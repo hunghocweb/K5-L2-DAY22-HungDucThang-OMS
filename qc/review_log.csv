@@ -1,0 +1,27 @@
+image,issue,status,reason,reviewer
+d22_wa11.jpg,Sai seat S1 và thiếu người S5 trong baseline,fixed,Đối chiếu ảnh và lượt độc lập: S3/S5 đều adult; sửa S1→S3 và bổ sung person S5; hai box IoU với lượt độc lập 0.9834/0.9881.,Đinh Quang Thắng
+d22_wa11.jpg,Bất đồng belt của person S3,ignored,Lượt độc lập ban đầu unknown; vùng áo ngực nhìn thấy không có dây chéo nên thống nhất not_fastened; S5 giữ unknown do cúi và cắt ảnh.,Đinh Quang Thắng
+d22_wa12.jpg,Hộp S5 bị gán person và person S3 thiếu belt,fixed,Hộp có cạnh/phẳng cứng nên đổi item S5 và chỉnh box; person S3 bị tối/cúi nên bổ sung belt=unknown.,Đinh Quang Thắng
+d22_wa13.jpg,Thiếu trẻ S3 và box túi S5 chưa ôm phần thấy,fixed,Bổ sung person child S3 can_review=true; túi lấy cả quai; lượt độc lập khớp person/item IoU=1.000.,Đinh Quang Thắng
+d22_wa13.jpg,Bất đồng belt và độ nhìn thấy mắt của trẻ S3,ignored,Lượt độc lập ban đầu belt unknown và ID3 visible; rà vùng ngực/yếm không dây chéo nên not_fastened; ID3 occluded vì mặt nghiêng/tối.,Đinh Quang Thắng
+d22_wa14.jpg,Hai box person cùng người S3,fixed,Ảnh chỉ có một người S3; xóa box trùng và giữ box theo phần nhìn thấy.,Đinh Quang Thắng
+d22_wa15.jpg,Trẻ S5 bị gán adult và thiếu ghế trẻ,fixed,Người nhỏ ngồi child_seat S5: sửa age=child can_review=true; bổ sung child_seat; lượt độc lập cùng lớp/seat với IoU tối thiểu 0.9329.,Đinh Quang Thắng
+d22_wa16.jpg,Túi xách S3 bị gán person trong baseline và từng nhận nhầm child_seat khi review,fixed,Vật tối S3 là túi xách: chốt item S3; giữ child_seat rỗng S5.,Đinh Quang Thắng
+d22_wa17.jpg,Thiếu trẻ S3 và cờ occluded ghế rỗng S5,fixed,Bổ sung person child S3 can_review=true; khôi phục child_seat rỗng S5 occluded=0; giữ child_seat cả hai ghế.,Đinh Quang Thắng
+d22_wa18.jpg,Thiếu infant S3 nằm ngược trong ghế,fixed,Trẻ nằm ngược vẫn có person S3; bản cuối age=child can_review=true belt=not_fastened.,Đinh Quang Thắng
+d22_wa19.jpg,Balô S3 bị gán person và person S5 thiếu belt,fixed,Đổi item S3 theo quai/ngăn túi và chỉnh box; S5 áo/yếm không dây chéo nên thêm belt=not_fastened.,Đinh Quang Thắng
+d22_wa20.jpg,Thiếu trẻ S5 trong baseline,fixed,Bổ sung person child S5 can_review=true; giữ child_seat S5 và ghế trống S3. Skeleton S5 đủ 17 ID.,Đinh Quang Thắng
+d22_wa03.jpg,Scope pose S3 sau review,fixed,Bản cuối có skeleton S3 với 7 điểm visible và mốc đầu ID4 visible; giữ skeleton S5 cùng ảnh.,Đinh Quang Thắng
+d22_wa05.jpg,Scope pose S3 sau review,confirmed,Đã chốt bản nhãn cuối trên CVAT: giữ skeleton S3 có 12 điểm visible và ID1–5 outside; kết thúc review cho ca này.,Đinh Quang Thắng
+d22_wa09.jpg,Pose person S5 ngoài scope,ignored,Giữ person OMS S5 và image pose rỗng theo quyết định scope sau review; không loại image khỏi XML.,Đinh Quang Thắng
+d22_wa08.jpg,Bất đồng belt của trẻ S3,fixed,Bản cuối chọn not_fastened sau rà ảnh; giữ age=child và can_review=true.,Đinh Quang Thắng
+d22_wa01.jpg,Vòng nhập và xuất bốn XML CVAT,fixed,Đã lưu và xuất đủ OMS before/after từ task #2819574 và Pose before/after từ task #2819602 bằng CVAT for images 1.1; đủ 20/8 ảnh; bỏ metadata và chạy lại checker.,Đinh Quang Thắng
+d22_wa08.jpg,Bất đồng tọa độ và trạng thái pose trẻ S3 giữa hai lượt,fixed,Đã rà các mốc theo phía ảnh và trạng thái visible/occluded/outside; bản after giữ hai skeleton đủ 17 ID từ export cuối của task Pose.,Đinh Quang Thắng
+d22_wa04.jpg,R_PENDING: trẻ S3 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa05.jpg,R_PENDING: trẻ S3 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa08.jpg,R_PENDING: trẻ S3 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa13.jpg,R_PENDING: trẻ S3 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa15.jpg,R_PENDING: trẻ S5 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa17.jpg,R_PENDING: trẻ S3 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa18.jpg,R_PENDING: trẻ S3 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
+d22_wa20.jpg,R_PENDING: trẻ S5 đã bật can_review,confirmed,"Đối chiếu người nhỏ trong ghế trẻ; giữ age=child và can_review=true. Đây là cờ cần người phụ trách duyệt, không phải ERROR và không xóa trẻ để tắt cảnh báo.",Đinh Quang Thắng
