@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,Đã xem 20 ảnh; after/oms.xml bổ sung person S5 wa11 và trẻ S3 wa13/wa17/wa18; trẻ S5 wa20.,Đinh Quang Thắng
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,After OMS giữ child_seat rỗng S3 wa06/wa07/wa09/wa20 và S5 wa16/wa17/wa18; bổ sung ghế S5 wa15. Vật S3 wa16 là túi xách.,Đinh Quang Thắng
+3,Seat đúng seat map và trùng ghế có lý do?,yes,S3 trái ảnh S4 giữa S5 phải ảnh; wa11 sửa S1 thành S3; wa14 xóa person trùng; person+child_seat cùng seat hợp lệ.,Đinh Quang Thắng
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,Trẻ trong ghế wa04/wa05/wa08/wa13/wa15/wa17/wa18/wa20 đều age=child và can_review=true; wa15 S5 sửa từ adult.,Đinh Quang Thắng
+5,Belt khớp bằng chứng nhìn thấy?,yes,Bản cuối giữ belt unknown cho adult S5 wa09/wa11 và S3 wa12 khi tư thế hoặc vùng tối hạn chế quan sát; các person còn lại not_fastened sau rà ảnh.,Đinh Quang Thắng
+6,Item đủ cỡ và không phải bộ phận xe?,yes,Sáu item: wa10 S3/S5; wa12 S5; wa13 S5; wa16 túi xách S3; wa19 balô S3. Không gán chi tiết xe thành item.,Đinh Quang Thắng
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Đã rà box theo phần nhìn thấy và giới hạn 960x640; giữ người bị che hoặc cắt ảnh. Wa18 trẻ nằm ngược và wa17 ghế rỗng S5 được kiểm lại.,Đinh Quang Thắng
+8,Đã lưu và export XML đủ thuộc tính?,yes,Đã lưu và xuất đủ OMS before/after từ task #2819574 và Pose before/after từ task #2819602 bằng CVAT for images 1.1; đủ 20/8 ảnh; bỏ metadata và chạy lại checker.,Đinh Quang Thắng
